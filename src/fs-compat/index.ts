@@ -1,6 +1,6 @@
 import type fs from 'fs';
 import lstat from './lstat.ts';
-import lstatReal from './lstatReal.ts';
+import lstatReal from './lstat-real.ts';
 import readdir from './readdir.ts';
 import realpath from './realpath.ts';
 import stat from './stat.ts';
